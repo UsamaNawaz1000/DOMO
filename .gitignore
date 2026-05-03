@@ -1,0 +1,37 @@
+# Flutter/Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub/
+.pub-cache/
+build/
+**/build/
+
+# IDE
+.idea/
+*.iml
+
+# Android/Gradle local and generated files
+android/.gradle/
+android/.kotlin/
+android/local.properties
+android/**/GeneratedPluginRegistrant.java
+
+# iOS/macOS generated files
+ios/Flutter/ephemeral/
+ios/Flutter/flutter_export_environment.sh
+ios/Flutter/Generated.xcconfig
+ios/Runner/GeneratedPluginRegistrant.*
+macos/Flutter/ephemeral/
+
+# Linux/Windows generated ephemeral links
+linux/flutter/ephemeral/
+windows/flutter/ephemeral/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Optional local env files
+.env
